@@ -65,3 +65,4 @@
 | 2026-12-17 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 57. Lauf in Folge ohne Aktivität (seit 30.09.) |
 | 2026-12-18 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 58. Lauf in Folge ohne Aktivität (seit 30.09.) |
 | 2026-12-21 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 59. Lauf in Folge ohne Aktivität (seit 30.09.). Meta-Retro (Montag) nur als Notiz: unverändert |
+| 2026-12-22 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 60. Lauf in Folge ohne Aktivität (seit 30.09.) |
