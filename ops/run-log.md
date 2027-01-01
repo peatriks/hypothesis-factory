@@ -73,3 +73,4 @@
 | 2026-12-29 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 65. Lauf in Folge ohne Aktivität (seit 30.09.) |
 | 2026-12-30 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 66. Lauf in Folge ohne Aktivität (seit 30.09.) |
 | 2026-12-31 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 67. Lauf in Folge ohne Aktivität (seit 30.09.) |
+| 2027-01-01 | – (Gegendruck) | wartet auf Review | – | P (Review PR #2, #3, #4) | 68. Lauf in Folge ohne Aktivität (seit 30.09.) |
